@@ -1,7 +1,7 @@
 
-* 忽略 javascript 錯誤
+## 忽略 javascript 錯誤
 
-取消勾选异常类型：表示忽略这种类型的异常，调试器不会因为它中断代码。
+**取消勾选异常类型：表示忽略这种类型的异常，调试器不会因为它中断代码**。
 
 ## 在 Microsoft Visual Studio Community 2022 中忽略特定 JavaScript 错误
 
