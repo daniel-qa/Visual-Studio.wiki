@@ -1,4 +1,34 @@
 
+* 忽略 javascript 錯誤
+
+## 在 Microsoft Visual Studio Community 2022 中忽略特定 JavaScript 错误
+
+如果希望在调试 JavaScript 代码时忽略特定的错误（如 `TypeError: Cannot read properties of undefined (reading 'nextSibling')`），可以通过以下方法实现：
+
+---
+
+### 方法 1：配置 Visual Studio 的调试选项
+
+Visual Studio 调试器允许通过异常设置忽略特定类型的 JavaScript 异常。
+
+#### 步骤
+
+1. **打开 Exception Settings 面板**：
+   - 在 Visual Studio 中，依次点击菜单 **Debug → Windows → Exception Settings**。
+
+2. **配置异常设置**：
+   - 在 **Exception Settings** 面板中，展开 **JavaScript Runtime Exceptions**。
+   - 找到并取消选中与错误相关的异常类型（例如，`TypeError`）。
+
+3. **手动添加自定义异常**（可选）：
+   - 如果找不到对应的异常类型，可以右键单击 **Exception Settings** 面板，选择 **Add Exception**。
+   - 输入错误的相关信息（如错误名称或描述），以便调试器忽略此类错误。
+
+---
+
+通过上述设置，调试器在遇到指定的异常时将不再中断执行，帮助你更专注于代码逻辑的其他部分。
+
+
 
 * **快速尋找**：
 
