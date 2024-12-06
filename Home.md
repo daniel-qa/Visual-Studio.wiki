@@ -24,6 +24,8 @@ Visual Studio 调试器允许通过异常设置忽略特定类型的 JavaScript 
    - 如果找不到对应的异常类型，可以右键单击 **Exception Settings** 面板，选择 **Add Exception**。
    - 输入错误的相关信息（如错误名称或描述），以便调试器忽略此类错误。
 
+![](https://github.com/daniel-qa/Visual-Studio/blob/main/PIC/VS%20Debug%20%E7%9A%84%20Exceptions%20%E8%A8%AD%E5%AE%9A.png?raw=true)
+
 ---
 
 通过上述设置，调试器在遇到指定的异常时将不再中断执行，帮助你更专注于代码逻辑的其他部分。
