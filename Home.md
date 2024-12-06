@@ -1,6 +1,8 @@
 
 * 忽略 javascript 錯誤
 
+取消勾选异常类型：表示忽略这种类型的异常，调试器不会因为它中断代码。
+
 ## 在 Microsoft Visual Studio Community 2022 中忽略特定 JavaScript 错误
 
 如果希望在调试 JavaScript 代码时忽略特定的错误（如 `TypeError: Cannot read properties of undefined (reading 'nextSibling')`），可以通过以下方法实现：
