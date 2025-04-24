@@ -4,4 +4,4 @@ dotnet --help
 
 dotnet --help -h 
 
-
+dotnet new --list
