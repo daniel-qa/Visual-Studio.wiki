@@ -9,17 +9,3 @@
 | `dotnet test` | 自动查找当前项目中的测试，并运行它们。如果使用 MSTest，它会执行所有 MSTest 测试。 |
 
 
-***
-
-dotnet --help
-
-dotnet --help -h 
-
-dotnet new --list
-
-* 查詢 package 版本
-
-
-* 安裝 mstest 套件
-
-* 運行 mstest
